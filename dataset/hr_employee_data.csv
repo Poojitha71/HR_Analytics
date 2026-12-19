@@ -1,0 +1,501 @@
+Employee_ID,Name,Age,Gender,Department,Job_Role,Salary,Joining_Date,Experience_Years,Education,Performance_Rating,Work_Mode,Attrition
+EMP0001,Ravi,32,Female,Operations,Operations Executive,295641,2020-01-30,0,Master's,1,Remote,Yes
+EMP0002,Isha,29,Female,Sales,Sales Manager,965271,2016-10-20,7,Master's,4,Remote,No
+EMP0003,Varun,30,Male,Marketing,Marketing Executive,425357,2022-07-26,8,PhD,4,Office,No
+EMP0004,Vikram,37,Female,Marketing,Marketing Executive,304950,2025-01-11,3,Bachelor's,5,Remote,Yes
+EMP0005,Meena,58,Female,Marketing,SEO Specialist,461792,2019-01-21,5,Bachelor's,4,Hybrid,No
+EMP0006,Ravi,27,Female,Finance,Finance Manager,1194712,2025-03-20,8,Bachelor's,3,Hybrid,Yes
+EMP0007,Sanjay,33,Male,Sales,Sales Executive,397785,2016-03-27,5,Master's,3,Office,No
+EMP0008,Vikram,60,Female,HR,HR Executive,600000,2021-10-11,30,Bachelor's,4,Hybrid,No
+EMP0009,Vikram,29,Male,Operations,Operations Executive,316201,2023-10-28,3,Diploma,3,Remote,No
+EMP0010,Sneha,47,Female,HR,Recruiter,750000,2019-03-18,23,Bachelor's,3,Remote,No
+EMP0011,Meena,22,Male,Finance,Finance Manager,811446,2023-06-21,0,Master's,1,Office,No
+EMP0012,Arjun,25,Male,Operations,Operations Manager,824097,2017-06-01,3,Bachelor's,2,Remote,No
+EMP0013,Priya,49,Male,Marketing,Marketing Manager,1500000,2026-02-20,20,Bachelor's,3,Office,No
+EMP0014,Neha,57,Female,IT,Data Analyst,1000000,2022-01-10,29,Bachelor's,3,Office,No
+EMP0015,Ananya,58,Male,Finance,Financial Analyst,1100000,2023-12-22,23,Bachelor's,4,Hybrid,No
+EMP0016,Priya,39,Male,Finance,Finance Manager,1275632,2016-01-10,11,Master's,2,Hybrid,No
+EMP0017,Rahul,28,Male,Sales,Sales Manager,1140343,2025-02-14,9,Diploma,3,Remote,No
+EMP0018,Neha,21,Female,HR,Recruiter,307930,2023-05-21,1,Master's,3,Hybrid,No
+EMP0019,Neha,42,Other,Finance,Financial Analyst,1076218,2023-11-25,21,Diploma,2,Office,Yes
+EMP0020,Aditya,37,Male,Finance,Finance Manager,1091979,2015-04-23,6,Diploma,3,Office,Yes
+EMP0021,Diya,27,Female,Marketing,Marketing Manager,850663,2023-10-03,2,Master's,3,Hybrid,No
+EMP0022,Pooja,45,Female,Marketing,SEO Specialist,800000,2021-07-06,22,PhD,3,Office,No
+EMP0023,Varun,24,Female,Operations,Operations Executive,324129,2020-04-08,3,Master's,3,Office,No
+EMP0024,Varun,56,Male,IT,Data Analyst,797868,2015-05-20,13,Bachelor's,3,Office,Yes
+EMP0025,Sanjay,26,Male,Sales,Sales Analyst,597706,2018-11-25,7,Master's,2,Office,No
+EMP0026,Neha,51,Male,IT,Software Engineer,827635,2023-01-28,9,Bachelor's,2,Hybrid,No
+EMP0027,Isha,39,Male,Operations,Operations Manager,1196684,2023-09-04,15,Master's,3,Office,No
+EMP0028,Arjun,59,Male,Marketing,SEO Specialist,642162,2016-05-31,15,Master's,2,Remote,No
+EMP0029,Kiran,47,Female,HR,HR Manager,1400000,2022-03-01,21,Bachelor's,4,Office,No
+EMP0030,Sanjay,30,Male,Marketing,Marketing Executive,473002,2017-06-06,9,Bachelor's,3,Hybrid,No
+EMP0031,Ravi,46,Male,Sales,Sales Analyst,900000,2023-07-02,24,Diploma,3,Office,No
+EMP0032,Aarav,39,Female,Marketing,SEO Specialist,614660,2015-02-19,12,Master's,3,Hybrid,No
+EMP0033,Ravi,59,Male,Sales,Sales Manager,845420,2025-10-26,5,Bachelor's,4,Remote,No
+EMP0034,Kavya,23,Female,Sales,Sales Manager,799204,2024-09-30,3,Master's,4,Office,No
+EMP0035,Sneha,33,Female,Sales,Sales Manager,964930,2015-01-19,8,Master's,4,Remote,No
+EMP0036,Aisha,48,Male,Operations,Operations Manager,1155137,2019-01-13,12,Master's,4,Office,No
+EMP0037,Kavya,40,Female,Sales,Sales Analyst,480069,2026-02-13,3,Diploma,3,Remote,Yes
+EMP0038,Aarav,48,Female,Sales,Sales Analyst,900000,2022-02-19,23,Master's,4,Office,No
+EMP0039,Priya,28,Female,HR,HR Manager,775396,2016-03-27,3,Bachelor's,3,Hybrid,No
+EMP0040,Isha,59,Female,IT,Software Engineer,1294460,2025-04-23,17,PhD,3,Office,No
+EMP0041,Varun,21,Female,Finance,Finance Manager,837402,2021-09-04,1,Diploma,3,Hybrid,No
+EMP0042,Ravi,23,Female,IT,Software Engineer,463566,2026-10-20,2,Bachelor's,3,Office,No
+EMP0043,Neha,33,Male,Sales,Sales Analyst,541067,2019-03-30,8,Bachelor's,5,Office,No
+EMP0044,Meena,48,Male,HR,HR Manager,1387095,2024-07-06,20,Bachelor's,3,Remote,No
+EMP0045,Varun,45,Male,Marketing,Marketing Manager,863987,2015-05-08,3,Master's,4,Hybrid,No
+EMP0046,Arjun,53,Female,HR,HR Manager,1400000,2022-07-24,32,Master's,3,Office,Yes
+EMP0047,Aisha,58,Male,Sales,Sales Analyst,900000,2018-11-16,26,Master's,3,Office,No
+EMP0048,Aditya,26,Female,HR,HR Manager,946399,2015-07-21,6,Diploma,2,Office,No
+EMP0049,Sneha,52,Female,HR,HR Manager,870481,2021-06-27,5,Master's,3,Office,No
+EMP0050,Kavya,41,Female,Sales,Sales Manager,1238587,2016-06-01,14,Bachelor's,4,Office,No
+EMP0051,Meena,36,Other,Operations,Operations Manager,1328309,2018-09-03,17,Bachelor's,3,Remote,No
+EMP0052,Sneha,41,Female,HR,HR Executive,389497,2020-06-11,10,Bachelor's,3,Office,No
+EMP0053,Priya,31,Female,Finance,Financial Analyst,456133,2024-09-15,3,Bachelor's,4,Office,Yes
+EMP0054,Ananya,57,Male,Finance,Accountant,800000,2025-05-30,23,Master's,3,Hybrid,Yes
+EMP0055,Diya,56,Female,HR,HR Executive,551741,2023-12-20,14,Diploma,5,Office,No
+EMP0056,Sneha,55,Male,Operations,Operations Manager,896137,2025-01-02,6,Bachelor's,3,Office,No
+EMP0057,Kavya,39,Male,Marketing,Marketing Executive,648620,2021-08-31,20,Master's,3,Office,No
+EMP0058,Neha,40,Female,Sales,Sales Analyst,563100,2015-07-27,9,Master's,3,Remote,No
+EMP0059,Priya,38,Female,Finance,Financial Analyst,785164,2022-03-18,11,Bachelor's,2,Office,No
+EMP0060,Diya,34,Male,Marketing,Marketing Executive,375728,2026-04-10,7,Bachelor's,2,Remote,No
+EMP0061,Sneha,35,Female,HR,HR Manager,1151936,2015-06-03,13,Bachelor's,4,Office,No
+EMP0062,Aisha,51,Female,Marketing,SEO Specialist,800000,2024-03-20,20,Bachelor's,4,Remote,No
+EMP0063,Pooja,21,Female,IT,Data Analyst,350000,2026-10-24,1,Diploma,4,Office,No
+EMP0064,Varun,23,Female,Finance,Accountant,389145,2019-02-27,4,Bachelor's,2,Remote,No
+EMP0065,Meena,36,Female,HR,Recruiter,300000,2022-02-13,2,Bachelor's,3,Hybrid,No
+EMP0066,Aisha,43,Other,Sales,Sales Analyst,900000,2021-01-04,22,Master's,2,Remote,Yes
+EMP0067,Meena,31,Female,Operations,Operations Executive,427196,2024-09-24,9,Diploma,1,Office,No
+EMP0068,Pooja,32,Female,HR,HR Manager,846869,2021-08-11,4,Bachelor's,4,Office,No
+EMP0069,Rohan,30,Other,Sales,Sales Executive,414687,2022-10-20,7,Bachelor's,3,Office,Yes
+EMP0070,Kavya,52,Female,Operations,Operations Executive,637117,2019-10-09,18,Bachelor's,2,Office,No
+EMP0071,Varun,36,Male,Operations,Operations Executive,423810,2018-07-30,11,Bachelor's,1,Office,No
+EMP0072,Rohan,28,Male,HR,HR Manager,935411,2025-07-16,8,Bachelor's,5,Hybrid,No
+EMP0073,Aarav,58,Male,Marketing,Marketing Executive,650000,2026-05-31,32,Master's,1,Office,Yes
+EMP0074,Varun,32,Male,Marketing,SEO Specialist,300000,2026-06-27,1,Bachelor's,3,Remote,No
+EMP0075,Rohan,44,Female,Operations,Operations Executive,650000,2021-12-30,20,Bachelor's,3,Remote,No
+EMP0076,Rahul,48,Female,Marketing,Marketing Manager,827091,2021-04-24,3,PhD,2,Remote,No
+EMP0077,Ravi,28,Female,IT,Software Engineer,897184,2017-12-24,9,Bachelor's,3,Office,No
+EMP0078,Aarav,48,Male,Operations,Operations Executive,650000,2022-03-27,24,Bachelor's,3,Hybrid,No
+EMP0079,Rahul,56,Female,Operations,Coordinator,348425,2018-03-23,6,Bachelor's,4,Office,Yes
+EMP0080,Neha,46,Female,Sales,Sales Manager,1500000,2023-03-14,21,Diploma,3,Hybrid,Yes
+EMP0081,Meena,28,Female,Marketing,SEO Specialist,418097,2016-07-13,6,Bachelor's,4,Hybrid,No
+EMP0082,Vikram,48,Female,Operations,Operations Executive,250000,2023-02-12,0,Diploma,5,Hybrid,No
+EMP0083,Sanjay,48,Female,IT,Team Lead,1562156,2018-06-25,16,Master's,4,Remote,No
+EMP0084,Aditya,57,Male,Sales,Sales Manager,1500000,2019-12-19,23,Bachelor's,3,Office,No
+EMP0085,Meena,56,Female,HR,HR Executive,600000,2022-12-25,33,Diploma,3,Office,Yes
+EMP0086,Arjun,47,Male,Operations,Coordinator,600000,2016-09-01,27,Bachelor's,4,Remote,No
+EMP0087,Arjun,37,Male,IT,Data Analyst,703842,2021-09-27,10,Bachelor's,4,Office,No
+EMP0088,Rahul,29,Female,Finance,Financial Analyst,625258,2026-04-13,8,PhD,3,Hybrid,No
+EMP0089,Kiran,53,Male,IT,Team Lead,1800000,2015-10-11,21,Master's,4,Office,Yes
+EMP0090,Diya,40,Female,IT,Team Lead,1566755,2023-01-07,16,Master's,1,Office,No
+EMP0091,Ravi,33,Male,Sales,Sales Analyst,350000,2017-12-27,0,Bachelor's,3,Office,No
+EMP0092,Aarav,48,Female,HR,Recruiter,392524,2017-03-27,1,Bachelor's,3,Office,No
+EMP0093,Ravi,49,Male,Finance,Accountant,433755,2015-03-24,5,Master's,2,Remote,No
+EMP0094,Aarav,33,Other,Marketing,Marketing Manager,1264483,2020-04-04,13,Bachelor's,2,Hybrid,No
+EMP0095,Meena,55,Female,Marketing,SEO Specialist,483820,2024-07-23,5,Bachelor's,4,Hybrid,No
+EMP0096,Neha,26,Male,IT,Data Analyst,416320,2023-08-11,1,Bachelor's,3,Hybrid,No
+EMP0097,Priya,38,Female,Sales,Sales Executive,250000,2020-09-24,0,Bachelor's,3,Hybrid,No
+EMP0098,Rahul,25,Other,Sales,Sales Manager,701725,2015-06-25,1,Diploma,3,Hybrid,No
+EMP0099,Pooja,45,Male,Marketing,SEO Specialist,799095,2022-05-28,20,Bachelor's,3,Office,Yes
+EMP0100,Kiran,22,Male,Finance,Finance Manager,800000,2016-01-05,0,Diploma,3,Hybrid,Yes
+EMP0101,Arjun,30,Female,HR,HR Manager,700000,2019-12-24,1,Bachelor's,4,Office,No
+EMP0102,Neha,50,Female,Finance,Accountant,800000,2020-10-02,21,Master's,4,Office,No
+EMP0103,Meena,25,Female,Operations,Coordinator,257976,2024-07-22,0,Bachelor's,4,Remote,No
+EMP0104,Arjun,53,Female,Operations,Coordinator,320573,2019-11-15,1,Bachelor's,4,Office,No
+EMP0105,Rahul,21,Male,HR,HR Executive,256647,2018-09-26,1,Bachelor's,3,Office,No
+EMP0106,Arjun,38,Male,Marketing,Marketing Manager,795903,2024-02-25,1,Bachelor's,2,Office,No
+EMP0107,Kiran,52,Female,HR,Recruiter,617535,2025-01-24,15,Master's,3,Office,No
+EMP0108,Varun,31,Male,Sales,Sales Executive,321195,2021-08-23,2,Diploma,2,Hybrid,No
+EMP0109,Aisha,41,Male,Operations,Coordinator,351261,2015-03-14,6,Master's,5,Office,Yes
+EMP0110,Arjun,46,Female,IT,Software Engineer,1400000,2023-02-10,21,Bachelor's,2,Office,Yes
+EMP0111,Rahul,45,Female,IT,Software Engineer,949595,2017-05-09,11,Bachelor's,3,Remote,No
+EMP0112,Kiran,42,Female,Marketing,SEO Specialist,800000,2025-07-23,23,Bachelor's,4,Office,Yes
+EMP0113,Aisha,47,Female,Sales,Sales Manager,1267658,2026-05-01,14,Master's,5,Hybrid,No
+EMP0114,Ravi,33,Female,Finance,Finance Manager,1146376,2021-08-21,7,Master's,4,Office,No
+EMP0115,Aarav,53,Female,Sales,Sales Analyst,554058,2017-11-30,9,Diploma,1,Remote,No
+EMP0116,Varun,54,Female,IT,Software Engineer,1400000,2021-01-26,34,Bachelor's,1,Hybrid,No
+EMP0117,Varun,55,Male,IT,Team Lead,1800000,2025-12-31,31,Master's,3,Hybrid,No
+EMP0118,Diya,21,Male,Operations,Operations Executive,268241,2021-03-09,2,Bachelor's,2,Remote,No
+EMP0119,Rohan,41,Female,Sales,Sales Executive,700000,2025-04-09,20,Master's,1,Hybrid,No
+EMP0120,Sanjay,26,Female,Sales,Sales Analyst,359907,2020-09-17,3,Master's,3,Office,No
+EMP0121,Ravi,48,Male,IT,Software Engineer,1400000,2016-01-04,25,Master's,5,Office,No
+EMP0122,Aditya,37,Male,Finance,Financial Analyst,496908,2022-09-05,3,Master's,3,Office,No
+EMP0123,Isha,25,Male,Marketing,Marketing Manager,973318,2015-05-31,5,Bachelor's,4,Hybrid,No
+EMP0124,Sneha,51,Male,Marketing,SEO Specialist,800000,2018-02-08,21,Master's,4,Office,Yes
+EMP0125,Kiran,25,Female,Sales,Sales Analyst,527440,2022-08-16,6,Bachelor's,3,Office,No
+EMP0126,Ravi,58,Male,Marketing,Marketing Executive,650000,2026-05-27,20,Master's,4,Office,No
+EMP0127,Rohan,23,Female,IT,Team Lead,984974,2021-06-04,3,Bachelor's,3,Office,No
+EMP0128,Varun,43,Female,IT,Data Analyst,766366,2021-02-28,13,Master's,2,Office,No
+EMP0129,Vikram,57,Female,Sales,Sales Executive,700000,2015-03-02,26,Diploma,4,Hybrid,No
+EMP0130,Sneha,57,Female,Sales,Sales Analyst,900000,2023-03-30,27,Diploma,2,Remote,No
+EMP0131,Rohan,30,Male,Operations,Coordinator,477497,2025-09-06,9,PhD,5,Remote,No
+EMP0132,Ravi,30,Female,Sales,Sales Analyst,355768,2018-08-30,0,Master's,3,Hybrid,No
+EMP0133,Sanjay,39,Male,Finance,Financial Analyst,493711,2018-03-30,1,Master's,3,Office,No
+EMP0134,Priya,37,Male,Marketing,SEO Specialist,342757,2019-04-01,2,Master's,3,Office,No
+EMP0135,Diya,41,Female,Sales,Sales Analyst,571058,2019-06-18,7,Diploma,2,Office,No
+EMP0136,Rohan,34,Male,HR,HR Executive,475534,2018-08-20,11,Bachelor's,1,Office,No
+EMP0137,Ananya,29,Male,Operations,Operations Executive,250000,2019-03-07,0,Diploma,4,Remote,No
+EMP0138,Neha,21,Female,HR,HR Manager,712587,2019-08-01,1,Diploma,4,Office,Yes
+EMP0139,Neha,33,Male,IT,Software Engineer,584361,2018-09-23,3,Master's,4,Office,No
+EMP0140,Isha,24,Female,Marketing,SEO Specialist,334053,2019-04-23,2,Bachelor's,3,Remote,No
+EMP0141,Vikram,21,Male,Sales,Sales Analyst,350669,2022-05-10,1,Bachelor's,4,Hybrid,No
+EMP0142,Ravi,60,Female,HR,HR Manager,1400000,2021-06-24,22,Diploma,4,Hybrid,No
+EMP0143,Rahul,52,Female,Marketing,SEO Specialist,800000,2025-04-15,24,Bachelor's,4,Hybrid,No
+EMP0144,Rahul,54,Female,IT,Team Lead,1725698,2021-08-31,18,Diploma,3,Hybrid,No
+EMP0145,Isha,48,Female,Finance,Accountant,415451,2020-06-16,4,Bachelor's,4,Office,No
+EMP0146,Rohan,51,Male,Operations,Operations Manager,1071469,2017-05-19,10,Bachelor's,4,Hybrid,No
+EMP0147,Aarav,28,Female,Marketing,SEO Specialist,487641,2017-10-11,7,Diploma,3,Office,No
+EMP0148,Arjun,59,Male,Marketing,Marketing Manager,1144684,2020-03-26,11,Master's,4,Hybrid,No
+EMP0149,Ravi,46,Female,Finance,Accountant,545913,2016-08-25,9,Master's,3,Remote,No
+EMP0150,Ananya,54,Male,Marketing,SEO Specialist,510473,2025-06-18,7,Master's,3,Office,No
+EMP0151,Meena,23,Female,IT,Team Lead,967535,2016-11-21,3,Bachelor's,1,Hybrid,No
+EMP0152,Aarav,32,Male,IT,Data Analyst,720989,2016-05-08,11,Master's,3,Hybrid,No
+EMP0153,Kiran,21,Female,Finance,Finance Manager,800000,2016-05-04,0,Bachelor's,3,Office,No
+EMP0154,Rahul,25,Female,Operations,Operations Executive,316354,2021-12-31,3,Diploma,4,Hybrid,No
+EMP0155,Sanjay,50,Female,Sales,Sales Executive,315392,2015-10-22,4,Diploma,2,Office,No
+EMP0156,Diya,50,Male,HR,HR Executive,599279,2026-01-10,20,Bachelor's,4,Remote,No
+EMP0157,Neha,37,Female,Sales,Sales Executive,358292,2022-10-14,7,Master's,4,Remote,No
+EMP0158,Varun,43,Male,Marketing,SEO Specialist,800000,2022-12-22,22,Master's,3,Remote,No
+EMP0159,Aarav,35,Male,HR,HR Manager,974268,2019-09-14,8,Bachelor's,4,Hybrid,No
+EMP0160,Isha,57,Male,Finance,Accountant,633546,2022-02-09,14,Diploma,5,Hybrid,No
+EMP0161,Aditya,41,Male,Finance,Accountant,678203,2020-02-17,15,Bachelor's,4,Hybrid,Yes
+EMP0162,Aditya,34,Female,Operations,Operations Executive,505956,2023-12-03,13,Bachelor's,4,Office,No
+EMP0163,Isha,22,Female,HR,HR Manager,805905,2022-09-18,3,Master's,5,Hybrid,Yes
+EMP0164,Neha,31,Male,IT,Software Engineer,468258,2016-03-20,1,Master's,4,Office,No
+EMP0165,Ravi,59,Male,HR,HR Executive,568601,2024-12-20,19,Master's,3,Hybrid,No
+EMP0166,Priya,58,Male,Marketing,Marketing Executive,343416,2017-01-11,5,Master's,4,Office,No
+EMP0167,Arjun,54,Male,IT,Team Lead,1393650,2020-08-03,11,Master's,4,Office,Yes
+EMP0168,Aditya,58,Other,Finance,Accountant,325092,2016-11-10,1,Master's,3,Hybrid,No
+EMP0169,Kiran,54,Male,HR,Recruiter,429623,2021-10-03,6,Bachelor's,3,Office,No
+EMP0170,Aditya,38,Male,Sales,Sales Analyst,764975,2025-02-14,15,Bachelor's,4,Office,No
+EMP0171,Aditya,50,Male,Operations,Operations Executive,285159,2018-09-20,2,Bachelor's,2,Office,Yes
+EMP0172,Aditya,35,Female,Sales,Sales Analyst,658712,2015-03-04,12,Bachelor's,5,Office,No
+EMP0173,Priya,47,Other,Operations,Operations Executive,260059,2022-01-03,2,Master's,3,Office,No
+EMP0174,Priya,54,Female,Marketing,SEO Specialist,800000,2025-04-27,26,Bachelor's,2,Office,No
+EMP0175,Kiran,58,Female,Sales,Sales Manager,1500000,2026-11-30,32,Bachelor's,3,Remote,No
+EMP0176,Rahul,53,Female,HR,HR Manager,1400000,2015-05-15,27,Bachelor's,1,Office,No
+EMP0177,Rahul,44,Male,HR,HR Manager,700000,2024-12-23,0,Diploma,4,Hybrid,No
+EMP0178,Sanjay,35,Female,Sales,Sales Analyst,563522,2020-11-05,7,Diploma,5,Office,Yes
+EMP0179,Priya,50,Female,HR,HR Executive,311648,2023-12-23,4,Master's,4,Hybrid,No
+EMP0180,Neha,37,Female,Marketing,Marketing Executive,569000,2017-04-02,15,Diploma,2,Hybrid,No
+EMP0181,Ananya,25,Female,IT,Software Engineer,453776,2023-06-02,2,Master's,2,Office,No
+EMP0182,Sneha,49,Female,Marketing,SEO Specialist,396024,2023-03-01,4,Master's,4,Hybrid,Yes
+EMP0183,Vikram,24,Female,Operations,Operations Manager,807366,2015-05-01,3,Bachelor's,5,Hybrid,No
+EMP0184,Aditya,30,Other,Marketing,Marketing Executive,350694,2019-06-26,5,Master's,3,Hybrid,No
+EMP0185,Ananya,37,Female,Operations,Operations Manager,1105412,2017-07-13,13,Master's,3,Remote,No
+EMP0186,Kiran,30,Female,HR,HR Executive,373593,2016-10-06,5,Master's,3,Office,No
+EMP0187,Isha,37,Female,IT,Software Engineer,1274359,2020-07-25,18,Master's,4,Remote,No
+EMP0188,Priya,40,Male,HR,HR Executive,400051,2022-07-24,8,Master's,4,Remote,No
+EMP0189,Ananya,44,Female,Finance,Accountant,575238,2020-08-30,11,Master's,3,Remote,No
+EMP0190,Vikram,25,Male,HR,HR Executive,315111,2015-08-30,2,Diploma,3,Office,No
+EMP0191,Pooja,54,Female,Operations,Operations Executive,615624,2022-04-22,15,Bachelor's,4,Hybrid,No
+EMP0192,Pooja,26,Other,HR,HR Executive,250000,2017-03-13,0,Master's,1,Hybrid,No
+EMP0193,Rahul,22,Female,HR,HR Manager,750532,2026-05-27,2,Bachelor's,3,Office,No
+EMP0194,Aarav,33,Male,IT,Software Engineer,1005672,2015-07-15,12,Master's,3,Office,No
+EMP0195,Ananya,31,Male,HR,HR Executive,321839,2020-12-27,6,Master's,2,Office,No
+EMP0196,Pooja,43,Male,IT,Data Analyst,1000000,2024-08-16,20,Bachelor's,2,Hybrid,No
+EMP0197,Arjun,36,Female,Sales,Sales Manager,1205301,2021-05-19,12,Master's,4,Hybrid,No
+EMP0198,Isha,51,Male,Finance,Financial Analyst,521783,2021-06-17,3,Bachelor's,4,Remote,No
+EMP0199,Sneha,31,Male,IT,Software Engineer,957097,2024-11-15,11,Master's,4,Remote,No
+EMP0200,Sanjay,36,Male,Operations,Coordinator,378591,2015-10-04,5,Bachelor's,4,Remote,No
+EMP0201,Arjun,28,Female,Sales,Sales Analyst,562831,2015-03-02,9,Master's,3,Office,No
+EMP0202,Sanjay,24,Female,IT,Data Analyst,416958,2024-04-13,2,Bachelor's,4,Remote,No
+EMP0203,Isha,60,Male,IT,Team Lead,1800000,2020-03-28,26,Master's,3,Hybrid,No
+EMP0204,Ravi,24,Male,Finance,Financial Analyst,566697,2025-10-02,4,Bachelor's,4,Hybrid,No
+EMP0205,Isha,45,Female,Operations,Operations Executive,650000,2022-02-04,24,Diploma,5,Hybrid,No
+EMP0206,Aarav,23,Female,Marketing,Marketing Manager,824157,2016-07-20,2,Diploma,3,Hybrid,No
+EMP0207,Rahul,52,Female,Marketing,Marketing Executive,650000,2025-10-10,32,Diploma,3,Remote,No
+EMP0208,Meena,23,Male,IT,Team Lead,921575,2019-04-21,3,Master's,3,Remote,No
+EMP0209,Ravi,47,Female,HR,HR Executive,600000,2018-04-15,24,Master's,2,Hybrid,No
+EMP0210,Kavya,49,Female,Operations,Coordinator,582961,2022-10-25,19,Bachelor's,2,Hybrid,No
+EMP0211,Meena,52,Female,Sales,Sales Executive,700000,2022-12-05,33,Bachelor's,4,Office,No
+EMP0212,Rahul,39,Female,HR,HR Executive,289013,2018-05-21,4,Bachelor's,5,Office,No
+EMP0213,Vikram,41,Male,HR,Recruiter,319246,2015-05-17,2,Master's,3,Office,No
+EMP0214,Kavya,25,Male,Operations,Operations Executive,363767,2017-10-26,4,Diploma,2,Remote,Yes
+EMP0215,Diya,38,Female,IT,Software Engineer,791810,2020-11-26,8,Bachelor's,2,Office,No
+EMP0216,Arjun,48,Female,IT,Software Engineer,1326673,2022-02-07,19,Diploma,4,Office,No
+EMP0217,Ravi,42,Female,IT,Team Lead,1071860,2016-10-23,5,Master's,3,Office,Yes
+EMP0218,Pooja,41,Female,IT,Team Lead,1635354,2021-10-08,17,Master's,3,Office,No
+EMP0219,Pooja,26,Female,Marketing,Marketing Executive,380822,2022-05-01,5,Bachelor's,3,Hybrid,No
+EMP0220,Isha,21,Female,IT,Software Engineer,480088,2021-04-27,2,Bachelor's,3,Office,No
+EMP0221,Aditya,25,Male,Marketing,Marketing Manager,857712,2015-03-28,3,Master's,3,Hybrid,No
+EMP0222,Priya,32,Female,Marketing,Marketing Manager,1190849,2021-11-17,11,Master's,4,Remote,Yes
+EMP0223,Rahul,46,Male,IT,Software Engineer,1400000,2023-01-21,24,Bachelor's,3,Hybrid,No
+EMP0224,Pooja,54,Male,Finance,Accountant,572681,2022-08-05,10,Master's,4,Office,No
+EMP0225,Neha,34,Other,Sales,Sales Executive,270533,2021-11-09,1,Diploma,3,Hybrid,No
+EMP0226,Kiran,46,Male,HR,HR Manager,1249450,2024-01-24,14,PhD,4,Remote,No
+EMP0227,Kiran,47,Male,Marketing,Marketing Manager,1209563,2019-08-28,11,Diploma,4,Hybrid,No
+EMP0228,Aarav,29,Male,Operations,Operations Manager,940157,2025-01-18,8,Bachelor's,2,Hybrid,Yes
+EMP0229,Aarav,46,Female,Operations,Coordinator,600000,2022-05-24,20,Bachelor's,3,Office,No
+EMP0230,Arjun,42,Male,Sales,Sales Analyst,900000,2024-12-08,23,Master's,3,Office,No
+EMP0231,Sanjay,50,Male,Operations,Coordinator,273245,2019-07-06,1,Bachelor's,4,Office,No
+EMP0232,Pooja,37,Male,Finance,Finance Manager,892051,2024-02-01,2,Bachelor's,3,Remote,No
+EMP0233,Pooja,46,Male,Operations,Coordinator,410838,2025-02-04,11,Bachelor's,5,Office,No
+EMP0234,Arjun,56,Male,HR,Recruiter,750000,2016-08-19,27,Bachelor's,2,Office,No
+EMP0235,Isha,21,Male,HR,Recruiter,328599,2016-04-29,1,Bachelor's,4,Remote,Yes
+EMP0236,Rahul,28,Female,Marketing,SEO Specialist,516459,2016-10-07,9,Bachelor's,4,Office,No
+EMP0237,Isha,55,Male,IT,Software Engineer,1386856,2023-06-17,20,Bachelor's,4,Office,No
+EMP0238,Vikram,35,Male,Finance,Accountant,304193,2016-12-21,0,Bachelor's,3,Remote,No
+EMP0239,Aditya,42,Male,Marketing,SEO Specialist,800000,2016-05-13,20,Master's,3,Office,No
+EMP0240,Meena,34,Male,Finance,Financial Analyst,466250,2019-08-01,2,Master's,4,Office,No
+EMP0241,Sneha,46,Female,IT,Data Analyst,882524,2023-05-26,19,Master's,3,Remote,No
+EMP0242,Ananya,48,Female,Operations,Operations Manager,735506,2015-04-25,1,Bachelor's,3,Remote,No
+EMP0243,Meena,43,Male,Operations,Coordinator,346755,2023-02-27,8,Bachelor's,3,Hybrid,Yes
+EMP0244,Isha,34,Male,IT,Software Engineer,493716,2019-10-03,2,Master's,3,Remote,No
+EMP0245,Arjun,44,Male,Marketing,Marketing Manager,1232863,2024-11-20,14,Master's,3,Remote,No
+EMP0246,Pooja,22,Female,IT,Software Engineer,407505,2021-03-03,1,Master's,3,Remote,No
+EMP0247,Arjun,46,Female,Sales,Sales Executive,700000,2021-04-13,25,Bachelor's,3,Hybrid,No
+EMP0248,Kavya,34,Female,HR,HR Manager,1040397,2024-12-09,10,Diploma,4,Hybrid,No
+EMP0249,Aisha,27,Male,Marketing,Marketing Manager,1038100,2015-05-27,8,Bachelor's,4,Hybrid,No
+EMP0250,Kavya,23,Female,Finance,Financial Analyst,414475,2025-11-26,0,Bachelor's,4,Hybrid,No
+EMP0251,Priya,43,Male,Sales,Sales Analyst,448882,2024-06-15,4,Master's,5,Office,No
+EMP0252,Arjun,38,Male,Marketing,Marketing Executive,533114,2021-08-07,11,Master's,3,Office,No
+EMP0253,Pooja,58,Male,IT,Data Analyst,666809,2015-05-17,10,Bachelor's,2,Office,No
+EMP0254,Aarav,55,Male,IT,Data Analyst,1000000,2024-03-14,29,Bachelor's,1,Hybrid,No
+EMP0255,Sneha,35,Female,IT,Software Engineer,1129128,2023-03-25,14,Master's,3,Hybrid,No
+EMP0256,Rahul,45,Female,IT,Software Engineer,1400000,2024-09-22,26,Bachelor's,5,Hybrid,Yes
+EMP0257,Sneha,57,Male,Finance,Accountant,800000,2015-01-19,34,Bachelor's,3,Office,No
+EMP0258,Rahul,48,Female,Sales,Sales Manager,700000,2021-02-20,0,Bachelor's,3,Hybrid,No
+EMP0259,Aisha,30,Other,Operations,Coordinator,340737,2016-03-24,3,PhD,3,Office,No
+EMP0260,Pooja,59,Female,HR,HR Manager,1249301,2020-05-02,15,Bachelor's,3,Office,No
+EMP0261,Isha,37,Female,Finance,Finance Manager,877255,2017-08-03,1,Diploma,4,Office,No
+EMP0262,Meena,59,Female,Finance,Financial Analyst,400000,2026-08-07,1,Master's,3,Remote,No
+EMP0263,Ravi,42,Other,Operations,Operations Manager,816439,2020-04-04,2,Diploma,5,Remote,No
+EMP0264,Arjun,46,Female,Operations,Operations Executive,367157,2023-02-25,7,Diploma,3,Hybrid,Yes
+EMP0265,Aditya,45,Male,HR,Recruiter,750000,2026-06-20,23,Bachelor's,2,Office,No
+EMP0266,Rahul,37,Male,HR,HR Manager,1185553,2025-12-29,14,Bachelor's,4,Remote,No
+EMP0267,Pooja,33,Female,Operations,Operations Manager,883645,2015-08-27,6,Bachelor's,2,Remote,No
+EMP0268,Neha,40,Male,IT,Software Engineer,607623,2015-07-24,5,Bachelor's,5,Office,No
+EMP0269,Sanjay,45,Female,Finance,Accountant,447684,2022-02-20,8,Master's,5,Hybrid,Yes
+EMP0270,Aisha,24,Male,Marketing,Marketing Manager,866070,2026-11-19,3,Bachelor's,4,Hybrid,No
+EMP0271,Ananya,30,Male,HR,HR Manager,1039240,2024-04-11,11,Bachelor's,4,Hybrid,No
+EMP0272,Ananya,23,Male,HR,Recruiter,300000,2023-02-20,0,Bachelor's,3,Hybrid,Yes
+EMP0273,Rohan,38,Male,Operations,Operations Manager,938458,2022-05-11,7,Diploma,5,Hybrid,No
+EMP0274,Sanjay,56,Female,Sales,Sales Analyst,875835,2026-05-29,22,Bachelor's,3,Office,No
+EMP0275,Meena,42,Female,Marketing,Marketing Executive,313369,2018-09-10,2,Bachelor's,4,Hybrid,No
+EMP0276,Priya,54,Female,Marketing,SEO Specialist,302703,2017-03-27,3,Bachelor's,5,Office,No
+EMP0277,Rahul,28,Female,HR,Recruiter,500178,2017-03-31,9,Diploma,5,Office,Yes
+EMP0278,Varun,60,Male,IT,Software Engineer,1400000,2015-07-12,24,Master's,4,Office,No
+EMP0279,Rahul,39,Female,Sales,Sales Executive,581141,2019-11-12,14,Bachelor's,3,Hybrid,No
+EMP0280,Kiran,57,Female,Marketing,Marketing Manager,1273749,2024-12-24,14,Bachelor's,5,Hybrid,No
+EMP0281,Pooja,26,Female,HR,HR Manager,970537,2015-09-08,6,Bachelor's,4,Office,No
+EMP0282,Sanjay,46,Male,Marketing,SEO Specialist,800000,2019-11-24,20,Bachelor's,5,Hybrid,No
+EMP0283,Sneha,54,Female,Sales,Sales Executive,700000,2025-02-17,34,Diploma,4,Hybrid,No
+EMP0284,Arjun,26,Female,Sales,Sales Manager,700000,2021-09-29,0,Master's,3,Office,No
+EMP0285,Aditya,57,Other,Finance,Financial Analyst,858622,2018-03-13,13,Bachelor's,3,Office,No
+EMP0286,Aditya,53,Female,Operations,Operations Manager,1131427,2025-08-29,11,Diploma,3,Hybrid,No
+EMP0287,Neha,42,Male,Operations,Operations Executive,562869,2018-01-01,16,Bachelor's,4,Office,No
+EMP0288,Aisha,41,Female,HR,Recruiter,440767,2022-05-03,6,Master's,3,Remote,No
+EMP0289,Ananya,26,Female,Sales,Sales Manager,729425,2020-01-22,0,Diploma,3,Office,No
+EMP0290,Arjun,26,Male,Finance,Accountant,327733,2025-09-09,2,Bachelor's,3,Remote,No
+EMP0291,Aarav,24,Female,Finance,Accountant,310153,2016-05-19,3,Master's,4,Hybrid,No
+EMP0292,Kiran,50,Female,Marketing,Marketing Manager,1207667,2019-06-10,12,Bachelor's,3,Hybrid,No
+EMP0293,Aditya,31,Male,Marketing,SEO Specialist,354660,2021-10-08,1,Bachelor's,2,Hybrid,No
+EMP0294,Aisha,50,Male,Finance,Financial Analyst,989456,2021-12-21,18,Bachelor's,3,Hybrid,No
+EMP0295,Arjun,51,Male,Marketing,Marketing Manager,1500000,2018-10-19,32,Bachelor's,2,Hybrid,No
+EMP0296,Rahul,44,Male,Sales,Sales Analyst,507808,2023-03-14,5,Master's,3,Hybrid,No
+EMP0297,Isha,29,Male,IT,Software Engineer,831795,2025-06-13,10,Diploma,2,Office,Yes
+EMP0298,Rahul,23,Female,Sales,Sales Executive,266911,2016-12-18,2,Master's,2,Remote,Yes
+EMP0299,Arjun,51,Male,Finance,Finance Manager,1700000,2024-07-16,22,Diploma,5,Office,No
+EMP0300,Kavya,60,Male,Finance,Financial Analyst,1100000,2016-10-20,26,PhD,4,Hybrid,No
+EMP0301,Diya,57,Female,Sales,Sales Executive,700000,2025-12-22,33,Bachelor's,3,Office,No
+EMP0302,Arjun,56,Female,Marketing,Marketing Executive,486089,2026-08-05,13,Bachelor's,5,Remote,No
+EMP0303,Meena,44,Male,Marketing,SEO Specialist,425144,2025-04-22,3,Bachelor's,1,Office,Yes
+EMP0304,Aisha,51,Male,Operations,Operations Executive,386773,2023-03-09,7,Master's,4,Hybrid,No
+EMP0305,Kavya,26,Male,Finance,Financial Analyst,554148,2020-10-05,5,Diploma,4,Hybrid,No
+EMP0306,Varun,22,Female,HR,HR Manager,768764,2018-06-09,2,Bachelor's,3,Office,No
+EMP0307,Priya,40,Male,Operations,Operations Manager,1346112,2021-10-18,18,Master's,3,Hybrid,No
+EMP0308,Diya,48,Female,Marketing,Marketing Manager,1500000,2016-01-19,29,Master's,3,Office,No
+EMP0309,Priya,31,Other,Sales,Sales Analyst,618828,2022-02-20,10,Master's,3,Remote,No
+EMP0310,Aditya,24,Male,Marketing,Marketing Manager,842999,2015-07-13,3,Bachelor's,4,Hybrid,No
+EMP0311,Meena,35,Female,Sales,Sales Manager,1320136,2025-06-04,16,Bachelor's,2,Office,No
+EMP0312,Rahul,26,Other,Operations,Operations Manager,700000,2025-03-08,0,Bachelor's,3,Hybrid,No
+EMP0313,Aarav,50,Male,Finance,Finance Manager,1125164,2022-01-25,7,Bachelor's,3,Office,No
+EMP0314,Vikram,58,Female,Marketing,Marketing Executive,650000,2022-01-09,23,Bachelor's,3,Office,No
+EMP0315,Pooja,22,Female,Sales,Sales Manager,751798,2022-07-26,1,Master's,3,Hybrid,No
+EMP0316,Ravi,35,Female,Finance,Accountant,467389,2022-08-30,5,Bachelor's,2,Office,Yes
+EMP0317,Diya,31,Female,HR,HR Executive,364771,2021-05-28,6,Diploma,4,Hybrid,Yes
+EMP0318,Arjun,28,Female,Sales,Sales Manager,888912,2024-04-29,5,Master's,3,Hybrid,No
+EMP0319,Kavya,46,Female,Operations,Operations Manager,1186056,2017-01-01,15,Master's,3,Office,No
+EMP0320,Rohan,25,Female,HR,HR Executive,297343,2022-11-12,0,Bachelor's,4,Remote,Yes
+EMP0321,Ravi,26,Female,HR,HR Executive,250000,2023-07-18,2,Master's,1,Office,No
+EMP0322,Sneha,46,Female,IT,Team Lead,1475456,2026-06-09,13,Diploma,4,Remote,No
+EMP0323,Rohan,24,Female,Marketing,Marketing Manager,844155,2022-02-17,2,Bachelor's,4,Office,Yes
+EMP0324,Isha,39,Male,Sales,Sales Manager,772896,2021-07-10,2,Bachelor's,3,Office,No
+EMP0325,Rahul,40,Male,HR,Recruiter,494610,2016-06-15,9,Master's,1,Office,No
+EMP0326,Meena,53,Male,IT,Team Lead,1644928,2026-10-26,18,Bachelor's,3,Remote,No
+EMP0327,Aisha,40,Male,Operations,Coordinator,399901,2016-09-26,8,Bachelor's,2,Hybrid,No
+EMP0328,Pooja,32,Male,Finance,Finance Manager,1313597,2019-11-05,11,Bachelor's,2,Hybrid,No
+EMP0329,Aisha,21,Female,Sales,Sales Executive,250000,2025-06-01,0,Bachelor's,3,Hybrid,Yes
+EMP0330,Neha,46,Male,HR,HR Manager,905325,2021-06-28,6,Master's,3,Remote,No
+EMP0331,Sanjay,34,Female,Marketing,Marketing Manager,1238635,2015-01-03,13,Bachelor's,3,Hybrid,No
+EMP0332,Varun,58,Male,IT,Software Engineer,817537,2015-07-25,8,Diploma,4,Office,No
+EMP0333,Priya,57,Female,HR,HR Executive,565114,2026-04-28,18,Master's,3,Hybrid,Yes
+EMP0334,Priya,31,Other,Marketing,Marketing Executive,261210,2022-03-06,3,Master's,2,Hybrid,Yes
+EMP0335,Sanjay,56,Male,HR,Recruiter,576601,2022-11-30,13,Master's,3,Office,Yes
+EMP0336,Aditya,33,Female,Sales,Sales Analyst,549238,2023-09-29,7,Diploma,4,Hybrid,No
+EMP0337,Isha,23,Male,Sales,Sales Manager,885245,2022-04-20,4,Bachelor's,3,Hybrid,No
+EMP0338,Diya,53,Female,Sales,Sales Analyst,771470,2024-01-20,16,Diploma,4,Hybrid,No
+EMP0339,Ananya,26,Male,Operations,Coordinator,403129,2017-06-16,5,Master's,3,Hybrid,No
+EMP0340,Varun,30,Female,Operations,Operations Executive,353165,2017-12-21,8,Master's,4,Office,No
+EMP0341,Vikram,25,Male,IT,Data Analyst,350000,2018-07-03,0,Master's,3,Office,No
+EMP0342,Kiran,43,Female,Sales,Sales Analyst,900000,2016-11-01,23,Bachelor's,3,Office,Yes
+EMP0343,Rahul,30,Female,Marketing,Marketing Manager,856477,2019-02-14,3,Bachelor's,3,Hybrid,No
+EMP0344,Meena,22,Male,HR,HR Executive,250000,2024-10-15,0,Master's,3,Office,No
+EMP0345,Neha,33,Male,Finance,Accountant,638435,2020-05-09,13,Bachelor's,3,Hybrid,No
+EMP0346,Neha,60,Male,Marketing,Marketing Manager,1136132,2015-09-07,10,Master's,3,Office,No
+EMP0347,Kiran,22,Male,Operations,Operations Manager,701438,2020-03-07,0,Bachelor's,4,Office,No
+EMP0348,Ravi,40,Female,Operations,Operations Manager,779955,2024-06-01,2,Bachelor's,5,Remote,No
+EMP0349,Sneha,21,Male,Marketing,Marketing Executive,250000,2020-01-28,0,Bachelor's,3,Hybrid,No
+EMP0350,Ananya,57,Male,Operations,Operations Executive,461479,2022-10-25,13,Bachelor's,3,Office,No
+EMP0351,Rohan,29,Male,Sales,Sales Analyst,548500,2019-02-12,8,Master's,3,Remote,No
+EMP0352,Isha,37,Female,IT,Software Engineer,554711,2024-04-08,3,Bachelor's,4,Remote,No
+EMP0353,Varun,29,Male,HR,Recruiter,529882,2024-10-11,10,Diploma,3,Office,Yes
+EMP0354,Arjun,31,Male,IT,Data Analyst,448741,2025-05-20,3,Master's,5,Office,No
+EMP0355,Meena,35,Male,HR,HR Manager,961461,2024-05-19,7,Bachelor's,3,Hybrid,Yes
+EMP0356,Isha,44,Male,HR,Recruiter,305065,2015-02-13,1,Master's,3,Remote,No
+EMP0357,Pooja,58,Female,IT,Software Engineer,1400000,2024-11-21,21,Diploma,4,Office,No
+EMP0358,Rohan,55,Male,Marketing,SEO Specialist,692162,2022-03-03,15,Master's,4,Hybrid,No
+EMP0359,Kavya,50,Male,HR,HR Executive,600000,2023-08-30,28,Bachelor's,3,Hybrid,No
+EMP0360,Diya,51,Female,IT,Data Analyst,1000000,2018-07-12,29,Diploma,3,Remote,No
+EMP0361,Sanjay,25,Female,HR,Recruiter,338655,2023-01-21,3,Master's,5,Remote,No
+EMP0362,Aditya,34,Male,Finance,Finance Manager,914925,2015-08-08,2,Bachelor's,1,Hybrid,No
+EMP0363,Sanjay,31,Female,Marketing,Marketing Manager,1166774,2020-04-09,10,Bachelor's,4,Hybrid,No
+EMP0364,Kiran,29,Female,Sales,Sales Manager,775258,2023-02-20,1,Master's,2,Hybrid,No
+EMP0365,Aarav,54,Male,HR,HR Executive,600000,2024-08-14,20,Bachelor's,4,Remote,No
+EMP0366,Neha,32,Female,Finance,Accountant,363906,2021-09-14,4,PhD,4,Remote,No
+EMP0367,Rahul,55,Female,Sales,Sales Executive,339809,2024-07-03,4,Bachelor's,3,Hybrid,No
+EMP0368,Rahul,55,Male,Sales,Sales Manager,1500000,2022-08-06,19,Diploma,4,Office,No
+EMP0369,Varun,21,Male,HR,HR Manager,718554,2017-09-17,0,Master's,1,Remote,No
+EMP0370,Priya,60,Male,IT,Data Analyst,408775,2023-01-25,2,Bachelor's,3,Hybrid,Yes
+EMP0371,Pooja,42,Female,HR,HR Manager,1103858,2019-12-18,11,Bachelor's,3,Hybrid,Yes
+EMP0372,Meena,49,Other,Finance,Financial Analyst,400000,2017-03-14,0,Master's,3,Remote,Yes
+EMP0373,Rohan,28,Female,Sales,Sales Executive,319129,2016-05-04,4,Master's,4,Hybrid,No
+EMP0374,Rahul,31,Male,HR,HR Manager,1087474,2024-09-26,12,Master's,1,Office,No
+EMP0375,Pooja,57,Female,IT,Data Analyst,624087,2019-02-02,8,Bachelor's,2,Remote,No
+EMP0376,Ravi,34,Female,HR,HR Executive,481423,2024-12-24,12,Bachelor's,2,Hybrid,No
+EMP0377,Kiran,50,Male,Marketing,SEO Specialist,495385,2022-12-01,8,Bachelor's,3,Office,No
+EMP0378,Arjun,55,Male,IT,Software Engineer,523812,2019-09-02,3,Master's,3,Office,No
+EMP0379,Neha,41,Female,Finance,Accountant,349407,2024-08-17,2,Bachelor's,4,Hybrid,No
+EMP0380,Pooja,57,Male,Sales,Sales Analyst,775402,2024-02-23,16,Bachelor's,5,Office,No
+EMP0381,Sanjay,25,Female,HR,Recruiter,300000,2015-02-23,1,Master's,4,Office,No
+EMP0382,Kiran,39,Male,IT,Team Lead,810169,2022-01-19,0,Diploma,3,Hybrid,No
+EMP0383,Aisha,34,Male,Marketing,Marketing Manager,989760,2024-10-31,7,Bachelor's,3,Hybrid,No
+EMP0384,Kiran,46,Male,IT,Data Analyst,693009,2016-09-07,12,Bachelor's,3,Hybrid,No
+EMP0385,Varun,24,Male,Operations,Coordinator,262176,2017-08-12,3,Master's,3,Hybrid,No
+EMP0386,Aditya,45,Female,Marketing,Marketing Executive,621902,2021-08-30,21,Master's,3,Office,No
+EMP0387,Aisha,45,Male,Finance,Financial Analyst,792425,2019-06-18,11,Bachelor's,2,Hybrid,Yes
+EMP0388,Isha,38,Female,Sales,Sales Analyst,712012,2022-08-13,13,Diploma,3,Remote,No
+EMP0389,Kiran,60,Female,Finance,Accountant,653015,2016-10-11,14,PhD,5,Hybrid,No
+EMP0390,Neha,28,Female,HR,HR Manager,997631,2021-06-05,8,Bachelor's,3,Remote,No
+EMP0391,Pooja,59,Male,IT,Data Analyst,970758,2023-12-23,18,Bachelor's,3,Remote,No
+EMP0392,Pooja,60,Female,Operations,Coordinator,600000,2022-03-25,25,Master's,1,Remote,No
+EMP0393,Ravi,34,Female,Marketing,SEO Specialist,387194,2025-05-29,3,Master's,3,Remote,No
+EMP0394,Sneha,52,Male,Marketing,Marketing Executive,650000,2022-01-05,28,Bachelor's,4,Hybrid,No
+EMP0395,Rahul,58,Male,IT,Data Analyst,1000000,2023-11-24,21,Master's,3,Remote,No
+EMP0396,Kiran,53,Female,Operations,Operations Executive,612655,2016-01-06,20,Master's,3,Remote,Yes
+EMP0397,Diya,43,Other,IT,Data Analyst,913697,2017-05-07,18,Bachelor's,1,Remote,Yes
+EMP0398,Kiran,35,Male,HR,Recruiter,394568,2016-01-19,5,Master's,3,Remote,Yes
+EMP0399,Sneha,53,Female,Finance,Accountant,729211,2025-08-13,19,Diploma,1,Hybrid,Yes
+EMP0400,Priya,45,Female,Marketing,SEO Specialist,800000,2021-12-27,24,Bachelor's,4,Hybrid,No
+EMP0401,Isha,37,Female,HR,HR Manager,1336417,2026-11-13,18,Bachelor's,4,Hybrid,Yes
+EMP0402,Diya,53,Other,Finance,Financial Analyst,499317,2026-09-30,3,Bachelor's,4,Hybrid,No
+EMP0403,Sanjay,22,Female,HR,HR Executive,250000,2022-06-18,2,Diploma,3,Hybrid,Yes
+EMP0404,Rahul,34,Male,Operations,Operations Executive,429501,2026-01-17,6,Diploma,4,Remote,No
+EMP0405,Kiran,60,Male,Marketing,Marketing Executive,650000,2024-01-07,27,Bachelor's,3,Hybrid,Yes
+EMP0406,Rohan,60,Male,IT,Team Lead,1800000,2026-08-22,27,Master's,3,Hybrid,No
+EMP0407,Sneha,59,Female,IT,Team Lead,925846,2025-12-02,3,Master's,4,Remote,Yes
+EMP0408,Pooja,26,Female,Finance,Accountant,453736,2017-07-11,5,Master's,1,Hybrid,No
+EMP0409,Pooja,26,Male,Sales,Sales Manager,843378,2022-12-25,3,Bachelor's,2,Hybrid,No
+EMP0410,Priya,23,Female,Operations,Coordinator,311282,2023-01-29,4,Bachelor's,4,Remote,Yes
+EMP0411,Aditya,27,Female,Finance,Accountant,392331,2023-05-05,2,Bachelor's,3,Office,No
+EMP0412,Isha,28,Female,Sales,Sales Manager,887837,2017-09-01,5,Master's,3,Remote,Yes
+EMP0413,Neha,35,Male,HR,Recruiter,536673,2018-05-15,11,Bachelor's,3,Hybrid,No
+EMP0414,Kavya,49,Female,Operations,Operations Manager,700000,2021-09-01,1,Diploma,4,Hybrid,Yes
+EMP0415,Arjun,53,Male,HR,HR Manager,1400000,2019-12-20,23,Bachelor's,5,Remote,No
+EMP0416,Rahul,50,Male,Marketing,SEO Specialist,300000,2023-01-13,1,Bachelor's,4,Hybrid,No
+EMP0417,Rahul,59,Male,Operations,Operations Manager,1400000,2018-09-25,26,Master's,3,Remote,No
+EMP0418,Sanjay,47,Male,Sales,Sales Analyst,900000,2025-10-15,22,Master's,3,Remote,No
+EMP0419,Vikram,56,Male,Marketing,Marketing Manager,750000,2015-07-23,0,Bachelor's,3,Hybrid,No
+EMP0420,Kiran,49,Female,IT,Team Lead,1163316,2015-06-10,7,Bachelor's,1,Hybrid,No
+EMP0421,Neha,58,Male,Sales,Sales Executive,700000,2017-02-07,22,Diploma,1,Office,No
+EMP0422,Arjun,53,Female,Finance,Finance Manager,1046289,2025-04-06,5,Bachelor's,3,Remote,No
+EMP0423,Rahul,57,Male,IT,Data Analyst,1000000,2022-01-25,21,Bachelor's,3,Remote,Yes
+EMP0424,Rahul,47,Female,IT,Team Lead,1800000,2017-12-29,24,PhD,5,Office,No
+EMP0425,Meena,53,Other,Finance,Financial Analyst,980642,2016-08-30,17,Bachelor's,3,Remote,No
+EMP0426,Diya,24,Male,Operations,Operations Executive,278731,2019-03-21,0,Bachelor's,3,Remote,No
+EMP0427,Vikram,42,Male,IT,Data Analyst,738611,2022-11-15,11,Bachelor's,2,Office,No
+EMP0428,Neha,22,Male,Sales,Sales Manager,762217,2023-09-27,1,Bachelor's,5,Remote,Yes
+EMP0429,Rohan,30,Female,Marketing,SEO Specialist,496434,2020-01-12,9,Bachelor's,4,Office,No
+EMP0430,Neha,25,Female,IT,Software Engineer,512679,2016-11-20,2,Bachelor's,4,Remote,No
+EMP0431,Aisha,30,Male,Sales,Sales Analyst,545784,2025-04-17,7,Bachelor's,5,Hybrid,No
+EMP0432,Priya,53,Female,HR,Recruiter,736575,2023-01-28,18,Bachelor's,3,Hybrid,No
+EMP0433,Sanjay,58,Male,Sales,Sales Executive,250000,2020-10-04,0,Master's,3,Office,No
+EMP0434,Kavya,33,Male,Marketing,SEO Specialist,450001,2016-01-01,8,Bachelor's,3,Office,No
+EMP0435,Arjun,51,Female,Sales,Sales Analyst,900000,2024-10-15,28,Bachelor's,3,Office,No
+EMP0436,Aditya,56,Male,Finance,Accountant,800000,2026-07-01,34,Diploma,3,Remote,No
+EMP0437,Meena,44,Female,Marketing,Marketing Manager,990554,2026-06-04,7,Master's,3,Office,Yes
+EMP0438,Diya,35,Male,Operations,Operations Executive,479304,2026-11-04,13,Bachelor's,5,Remote,No
+EMP0439,Priya,49,Other,HR,HR Manager,739101,2021-07-06,2,Diploma,5,Office,No
+EMP0440,Sanjay,28,Male,Finance,Finance Manager,912529,2018-04-20,3,Bachelor's,4,Hybrid,No
+EMP0441,Aarav,25,Male,Operations,Operations Executive,286521,2025-07-06,0,Bachelor's,4,Office,Yes
+EMP0442,Ravi,49,Female,Sales,Sales Analyst,704616,2022-06-28,12,Master's,4,Office,No
+EMP0443,Sneha,24,Male,Marketing,Marketing Manager,892448,2024-03-01,4,Master's,3,Hybrid,No
+EMP0444,Kavya,32,Other,HR,Recruiter,446508,2019-08-03,5,Bachelor's,2,Office,No
+EMP0445,Rohan,22,Female,Finance,Finance Manager,800000,2015-10-26,0,Bachelor's,4,Office,No
+EMP0446,Vikram,47,Female,Operations,Operations Executive,474051,2017-08-14,13,Master's,4,Remote,No
+EMP0447,Sneha,51,Female,Operations,Operations Manager,970907,2018-01-19,7,Bachelor's,1,Remote,No
+EMP0448,Sneha,56,Female,HR,HR Executive,599889,2021-11-10,19,Diploma,5,Hybrid,No
+EMP0449,Diya,56,Female,Sales,Sales Executive,700000,2019-01-14,32,Bachelor's,2,Office,No
+EMP0450,Kiran,46,Female,HR,HR Executive,600000,2025-03-15,25,Diploma,3,Remote,No
+EMP0451,Aarav,47,Female,Operations,Operations Manager,953791,2024-07-03,6,Master's,4,Office,No
+EMP0452,Arjun,25,Male,IT,Team Lead,948396,2022-09-29,4,PhD,3,Office,Yes
+EMP0453,Aditya,40,Male,Finance,Finance Manager,1682047,2022-10-21,20,Master's,2,Hybrid,No
+EMP0454,Arjun,31,Female,HR,Recruiter,306857,2021-11-11,0,Master's,3,Hybrid,Yes
+EMP0455,Pooja,30,Male,Operations,Operations Manager,1069064,2025-04-28,9,Bachelor's,4,Office,No
+EMP0456,Sneha,60,Female,Sales,Sales Analyst,581493,2023-02-12,8,Bachelor's,3,Remote,Yes
+EMP0457,Kavya,58,Male,Operations,Operations Manager,1400000,2017-08-07,23,Bachelor's,4,Office,No
+EMP0458,Aditya,26,Male,Sales,Sales Analyst,442918,2022-10-21,4,Diploma,3,Hybrid,Yes
+EMP0459,Ravi,28,Female,HR,Recruiter,317054,2015-06-15,0,PhD,1,Office,No
+EMP0460,Kiran,43,Female,Sales,Sales Executive,433159,2024-07-18,8,Bachelor's,5,Office,No
+EMP0461,Neha,46,Male,Marketing,SEO Specialist,652346,2021-11-14,16,Bachelor's,1,Remote,Yes
+EMP0462,Aditya,32,Female,Marketing,Marketing Executive,413788,2017-07-08,7,Bachelor's,5,Remote,No
+EMP0463,Rohan,46,Female,Marketing,Marketing Executive,650000,2015-04-24,20,Master's,3,Remote,No
+EMP0464,Arjun,33,Male,IT,Software Engineer,524100,2024-08-05,2,Bachelor's,5,Office,No
+EMP0465,Aarav,60,Female,HR,HR Manager,1120999,2017-09-18,12,Master's,2,Office,No
+EMP0466,Aditya,38,Male,Operations,Operations Manager,1021314,2025-07-06,10,Diploma,3,Remote,No
+EMP0467,Aditya,45,Male,Operations,Coordinator,408224,2018-06-12,13,Bachelor's,3,Office,No
+EMP0468,Isha,53,Other,IT,Software Engineer,1304711,2024-05-19,18,Bachelor's,2,Hybrid,No
+EMP0469,Pooja,60,Male,Sales,Sales Analyst,657458,2016-05-29,10,Bachelor's,4,Office,Yes
+EMP0470,Rohan,32,Female,IT,Software Engineer,1029865,2023-10-02,12,Bachelor's,3,Remote,No
+EMP0471,Sanjay,56,Female,Sales,Sales Manager,724482,2022-01-28,0,Bachelor's,3,Hybrid,No
+EMP0472,Aditya,24,Male,Sales,Sales Manager,817773,2015-03-09,3,Bachelor's,2,Office,No
+EMP0473,Sneha,25,Female,Finance,Financial Analyst,502623,2019-05-16,2,Diploma,3,Remote,Yes
+EMP0474,Neha,57,Female,Operations,Operations Executive,497724,2015-01-19,11,Bachelor's,4,Hybrid,No
+EMP0475,Aarav,28,Male,Marketing,SEO Specialist,462320,2022-06-23,7,Bachelor's,3,Office,No
+EMP0476,Sanjay,48,Female,Sales,Sales Executive,427797,2024-08-22,7,Diploma,4,Hybrid,No
+EMP0477,Neha,51,Female,Finance,Finance Manager,1278921,2016-07-26,11,Master's,4,Remote,No
+EMP0478,Aarav,29,Female,Operations,Operations Executive,266200,2021-03-08,0,Bachelor's,4,Office,No
+EMP0479,Ravi,49,Female,Marketing,Marketing Manager,1161026,2022-12-12,12,Master's,3,Remote,No
+EMP0480,Aisha,34,Male,Sales,Sales Executive,415833,2016-10-12,9,Bachelor's,4,Office,No
+EMP0481,Isha,60,Female,Sales,Sales Analyst,900000,2022-01-31,27,Master's,5,Hybrid,No
+EMP0482,Sanjay,42,Female,IT,Data Analyst,508126,2023-12-07,4,Master's,4,Hybrid,No
+EMP0483,Varun,31,Female,IT,Team Lead,1169008,2018-08-31,7,Master's,3,Hybrid,No
+EMP0484,Pooja,43,Female,Operations,Operations Manager,1400000,2024-12-13,24,Bachelor's,4,Hybrid,Yes
+EMP0485,Kiran,21,Female,Marketing,SEO Specialist,300000,2022-09-28,2,PhD,4,Hybrid,Yes
+EMP0486,Arjun,57,Female,Sales,Sales Analyst,900000,2021-01-26,22,Bachelor's,4,Remote,No
+EMP0487,Neha,41,Female,Operations,Operations Executive,503625,2024-09-09,12,Bachelor's,1,Office,No
+EMP0488,Isha,46,Female,Operations,Operations Executive,513958,2017-11-03,14,Bachelor's,3,Remote,No
+EMP0489,Sneha,56,Female,HR,HR Executive,600000,2025-11-22,22,Bachelor's,4,Office,No
+EMP0490,Pooja,43,Female,IT,Software Engineer,1243332,2023-02-09,16,Bachelor's,3,Hybrid,Yes
+EMP0491,Ravi,21,Female,Marketing,Marketing Executive,288191,2023-11-01,2,PhD,4,Remote,No
+EMP0492,Rohan,60,Male,Sales,Sales Manager,1473643,2018-01-03,19,Diploma,3,Office,No
+EMP0493,Diya,35,Male,Operations,Operations Executive,293223,2021-05-13,1,Bachelor's,3,Office,No
+EMP0494,Ravi,41,Male,Sales,Sales Manager,789956,2017-07-28,3,Bachelor's,2,Office,No
+EMP0495,Aisha,29,Female,HR,HR Manager,705796,2025-03-05,0,Bachelor's,3,Remote,Yes
+EMP0496,Kiran,29,Female,Marketing,SEO Specialist,414589,2024-05-07,3,Bachelor's,5,Remote,No
+EMP0497,Arjun,30,Female,Operations,Coordinator,322076,2018-12-19,1,Bachelor's,4,Remote,Yes
+EMP0498,Vikram,46,Male,Sales,Sales Analyst,461198,2016-07-24,4,Diploma,4,Remote,No
+EMP0499,Vikram,55,Female,IT,Data Analyst,927861,2022-12-14,18,Bachelor's,3,Hybrid,No
+EMP0500,Kavya,45,Male,HR,Recruiter,623070,2021-11-10,14,Bachelor's,4,Office,No
